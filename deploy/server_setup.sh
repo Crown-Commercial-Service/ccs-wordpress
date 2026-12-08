@@ -73,17 +73,16 @@ if [ ! -e "$FIRST_RUN_PATH" ]; then
 
     sudo yum clean metadata
     sudo yum -y install \
-        php8.2 \
-        php-mysqlnd.x86_64 \
-        php-opcache.x86_64 \
-        php-xml.x86_64 \
-        php-gd.x86_64 \
-        php-devel.x86_64 \
-        php-intl.x86_64 \
-        php-mbstring.x86_64 \
-        php-bcmath.x86_64 \
-        php-soap.x86_64 \
-        php-json.x86_64
+        php8.3 \
+        php8.3-mysqlnd \
+        php8.3-opcache \
+        php8.3-xml \
+        php8.3-gd \
+        php8.3-devel \
+        php8.3-intl \
+        php8.3-mbstring \
+        php8.3-bcmath \
+        php8.3-soap
         
     php -v
 

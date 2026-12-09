@@ -159,7 +159,7 @@ class TreeCompiler
             $this->dispatch($arg);
             $this->write('%s[] = $value;', $args)->write('$value = %s;', $value);
         }
-        return $this->write('$value = Fd::getInstance()->__invoke("%s", %s);', $node['value'], $args);
+        return $this->write('$value = Fd::getInstance()->__invoke(%s, %s);', \var_export($node['value'], \true), $args);
     }
     private function visit_slice(array $node)
     {

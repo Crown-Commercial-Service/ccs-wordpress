@@ -107,7 +107,8 @@ define( 'WP_CACHE_KEY_SALT', getenv('WP_WP_CACHE_KEY_SALT'));
 $table_prefix = getenv('WP_TABLE_PREFIX');
 
 
-
+// Raise PHP memory for the MDM import (server default 128M exhausts during post-import tasks)
+define( 'WP_MEMORY_LIMIT', '512M' );
 
 /* That's all, stop editing! Happy blogging. */
 
